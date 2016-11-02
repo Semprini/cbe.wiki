@@ -6,6 +6,8 @@ If you want to use the classes in other projects this project can be included in
     django-filter>=0.15.3
     git+https://github.com/Semprini/cbe.git#egg=cbe
 
+Note: Don't rely on me - fork this so you can manage your own dependencies.
+
 This will install cbe into your site packages and allow you to add it to your installed_apps in settings.py:
 
     INSTALLED_APPS = (
