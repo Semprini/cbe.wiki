@@ -7,7 +7,9 @@ If you want to use the classes in other projects this project can be included in
     git+https://github.com/Semprini/cbe.git#egg=cbe
 
 Note: Don't rely on me - fork this so you can manage your own dependencies.
+
     pip install -r requirements.txt
+
 This will install cbe into your site packages and allow you to add it to your installed_apps in settings.py:
 
     INSTALLED_APPS = (
