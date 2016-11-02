@@ -1,14 +1,9 @@
 If you want to use the classes in other projects this project can be included in requirements.txt of your project:
-
-`django>=1.8.5
-
+``django>=1.8.5
 djangorestframework>=3.5.2
-
 markdown>=2.6.7
-
 django-filter>=0.15.3
-
-git+https://github.com/Semprini/cbe.git#egg=cbe`
+git+https://github.com/Semprini/cbe.git#egg=cbe``
 
 This will install cbe into your site packages and allow you to add it to your installed_apps in settings.py:
 
