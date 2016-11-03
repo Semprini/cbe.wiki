@@ -1,4 +1,12 @@
-Things to be done:
+General:
 - OAuth 2.0
-- More comprehensive RESTful interface
 
+Modelling:
+- Party.Identification
+- Agreement
+- BusinessInteraction.Notification
+- BusinessInteraction.Request
+- BusinessInteraction.Response
+- TroubleTicket
+- Resource
+- Customer
