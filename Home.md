@@ -2,6 +2,8 @@ My micro-service reference architecture states that it is a mistake for companie
 
 We must stop letting products own our data and start treating our data as it's own product. To do this we need a data model which can be de-normalized enough to service all contexts within the business but still obvious, extendable and versionable in it's own right.
 
+The CBE projects goal is to provide a generic schema/API/persistence layer which can be used for all the common functions in an enterprise and extended for each industry/business.
+
 [[https://github.com/Semprini/cbe/blob/master/docs/classParty.png]]
 [[https://github.com/Semprini/cbe/blob/master/docs/classLocation.png]]
 [[https://github.com/Semprini/cbe/blob/master/docs/classBusinessInteraction.png]]
