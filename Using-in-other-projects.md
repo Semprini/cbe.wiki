@@ -20,6 +20,8 @@ This will install cbe into your site packages and allow you to add it to your in
         'cbe.business_interaction',)
 
 To add the classes to the rest interface we grab the router from cbe.urls and include it in the new projects urls.py:
+    from cbe.urls import cberouter
+
     router = DefaultRouter()
     ...add your routes here...
     
