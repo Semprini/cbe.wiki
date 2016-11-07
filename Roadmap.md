@@ -11,4 +11,3 @@ Modelling:
 - BusinessInteraction.Response
 - TroubleTicket
 - Resource
-- Customer
