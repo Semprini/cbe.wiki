@@ -1,12 +1,20 @@
-General:
+# v1.0
+
+## General
 - Dockerize
 - OAuth 2.0
+- Selective synchronization
 
-Modelling:
-- Party.Identification
+## Modelling
 - Agreement
 - BusinessInteraction.Notification
 - BusinessInteraction.Request
 - BusinessInteraction.Response
-- TroubleTicket
+- Catalog
+- Party.Identification
+- Policy
+- Project
 - Resource
+- Supplier/Partner
+- Trouble
+- Workforce
