@@ -4,9 +4,10 @@ It is common, especially when implementing SOA to have a master of specific busi
 
 The CBE projects goal is to provide a generic schema/API/persistence layer which can be used for all the common functions in an enterprise and extended for each industry/business.
 
+Examples from the data model:
 [[https://github.com/Semprini/cbe/blob/master/docs/classParty.png]]
 [[https://github.com/Semprini/cbe/blob/master/docs/classLocation.png]]
-[[https://github.com/Semprini/cbe/blob/master/docs/classBusinessInteraction.png]]
+
 
 
 The data model is designed to be extended for each industry/organization. PartyRole is the main abstract entity which concrete classes should be derived.
