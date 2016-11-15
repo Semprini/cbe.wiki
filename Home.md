@@ -10,5 +10,4 @@ Examples from the data model:
 
 
 
-The data model is designed to be extended for each industry/organization. PartyRole is the main abstract entity which concrete classes should be derived.
-
+The data model is designed to be extended for each industry/organization. 
