@@ -9,5 +9,4 @@ Examples from the data model:
 [[https://github.com/Semprini/cbe/blob/master/docs/classLocation.png]]
 
 
-
-The data model is designed to be extended for each industry/organization. 
+ 
