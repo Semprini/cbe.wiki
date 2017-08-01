@@ -4,6 +4,8 @@
 - Dockerize
 - OAuth 2.0
 - Selective synchronization
+- Polyglot persistence
+- Row level permissions
 
 ## Modelling
 - Agreement
